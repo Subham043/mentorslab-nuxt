@@ -75,6 +75,9 @@
                 <li class="">
                   <NuxtLink to="/school-audit">School Audit</NuxtLink>
                 </li>
+                <li class="">
+                  <a href="https://facultyleads.com" target="_blank">Faculty Leads</a>
+                </li>
                 <!-- <li class="">
                   <NuxtLink to="/contact-us">Contact</NuxtLink>
                 </li> -->
@@ -160,6 +163,9 @@
             </li>
             <li>
               <NuxtLink to="/contact-us">Contact</NuxtLink>
+            </li>
+            <li>
+              <a href="https://facultyleads.com" target="_blank">Faculty Leads</a>
             </li>
           </ul>
         </div>

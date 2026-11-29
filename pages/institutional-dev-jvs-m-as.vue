@@ -4,7 +4,7 @@
     <section
       class="relative w-full bg-white pt-10 pb-16 lg:py-16 overflow-hidden border-b border-gray-100"
     >
-      <div class="max-w-[1240px] mx-auto px-4 sm:px-6">
+      <div class="container mx-auto px-4 sm:px-6">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <!-- Left Column: Verbatim Hero Copy -->
           <div class="lg:col-span-7 flex flex-col items-start pr-0 lg:pr-6">
@@ -42,16 +42,6 @@
               unparalleled education to the target community and are adept at
               launching independent school brands.
             </p>
-            <!-- CTA Button -->
-            <a
-              class="inline-flex items-center gap-2 bg-[#1b3a5b] hover:bg-primary text-white text-sm font-semibold px-7 py-3 rounded shadow transition-all duration-200 hover:shadow-md"
-              href="#what-we-offer"
-            >
-              <span>Read More</span>
-              <span class="material-symbols-outlined text-[16px]"
-                >arrow_forward</span
-              >
-            </a>
           </div>
           <!-- Right Column: Creative Child Learning Scene -->
           <div class="lg:col-span-5 relative flex justify-center">
@@ -80,80 +70,9 @@
         </div>
       </div>
     </section>
-    <!-- ================= 2. THREE KEY SERVICE PILLARS ================= -->
-    <section class="w-full bg-[#f8faff] py-14 border-b border-gray-200/70">
-      <div class="max-w-[1240px] mx-auto px-4 sm:px-6">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <!-- Pillar 1: School Setup -->
-          <div
-            class="flex items-start gap-4 p-5 bg-white rounded-xl shadow-xs border border-gray-100 hover:border-primary/40 hover:shadow-sm transition-all"
-          >
-            <div
-              class="w-12 h-12 rounded-lg bg-primary-light flex items-center justify-center text-primary shrink-0"
-            >
-              <span class="material-symbols-outlined text-[26px]"
-                >settings_suggest</span
-              >
-            </div>
-            <div>
-              <h3 class="font-display text-lg font-bold text-gray-900 mb-2">
-                School Setup
-              </h3>
-              <p class="text-xs sm:text-[13px] text-gray-600 leading-relaxed">
-                We provide turnkey assistance required to start new
-                International Baccalaureate (IB), Cambridge International
-                (IGCSE), CBSE, ICSE board schools anywhere in India.
-              </p>
-            </div>
-          </div>
-          <!-- Pillar 2: School Improvement -->
-          <div
-            class="flex items-start gap-4 p-5 bg-white rounded-xl shadow-xs border border-gray-100 hover:border-primary/40 hover:shadow-sm transition-all"
-          >
-            <div
-              class="w-12 h-12 rounded-lg bg-primary-light flex items-center justify-center text-primary shrink-0"
-            >
-              <span class="material-symbols-outlined text-[26px]"
-                >trending_up</span
-              >
-            </div>
-            <div>
-              <h3 class="font-display text-lg font-bold text-gray-900 mb-2">
-                School Improvement
-              </h3>
-              <p class="text-xs sm:text-[13px] text-gray-600 leading-relaxed">
-                We undertake school improvement assignments, determine criteria
-                of improvement, set a clear transformation path and provide
-                guidance, thereby increasing the ROI.
-              </p>
-            </div>
-          </div>
-          <!-- Pillar 3: School Management -->
-          <div
-            class="flex items-start gap-4 p-5 bg-white rounded-xl shadow-xs border border-gray-100 hover:border-primary/40 hover:shadow-sm transition-all"
-          >
-            <div
-              class="w-12 h-12 rounded-lg bg-primary-light flex items-center justify-center text-primary shrink-0"
-            >
-              <span class="material-symbols-outlined text-[26px]">groups</span>
-            </div>
-            <div>
-              <h3 class="font-display text-lg font-bold text-gray-900 mb-2">
-                School Management
-              </h3>
-              <p class="text-xs sm:text-[13px] text-gray-600 leading-relaxed">
-                We assist promoters of national and international schools to
-                manage their day and residential institutions by streamlining
-                and automation of school functions.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
     <!-- ================= 3. STATS SECTION ================= -->
     <section class="w-full py-16 bg-white border-b border-gray-200">
-      <div class="max-w-[1240px] mx-auto px-4 sm:px-6">
+      <div class="container mx-auto px-4 sm:px-6">
         <!-- Header -->
         <div class="text-center max-w-3xl mx-auto mb-14">
           <h2
@@ -349,30 +268,12 @@
         </div>
       </div>
     </section>
-    <!-- ================= 4. PROMO BANNER 1 ================= -->
-    <section class="w-full bg-[#1e2f42] text-white py-6">
-      <div
-        class="max-w-[1240px] mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4"
-      >
-        <h3
-          class="font-display text-lg sm:text-xl font-semibold tracking-wide text-center sm:text-left"
-        >
-          Everything you need to Start a School in India
-        </h3>
-        <a
-          class="inline-flex items-center justify-center px-6 py-2 rounded text-xs uppercase tracking-wider font-semibold border border-white hover:bg-white hover:text-[#1e2f42] transition-colors"
-          href="#contact"
-        >
-          Know More
-        </a>
-      </div>
-    </section>
     <!-- ================= 5. WHAT WE OFFER SECTION ================= -->
     <section
       class="w-full py-16 bg-[#fbfcfd] border-b border-gray-200"
       id="what-we-offer"
     >
-      <div class="max-w-[1240px] mx-auto px-4 sm:px-6">
+      <div class="container mx-auto px-4 sm:px-6">
         <div class="text-center mb-12">
           <h2 class="font-display text-2xl sm:text-3xl font-bold text-gray-900">
             What We Offer
@@ -402,11 +303,6 @@
               establishment of your new school be it CBSE, ICSE, IGCSE, IB or
               state board.
             </p>
-            <a
-              class="text-xs font-semibold text-primary hover:underline"
-              href="#"
-              >Read more...</a
-            >
           </div>
           <div
             class="text-center flex flex-col items-center p-6 bg-white rounded-xl shadow-xs border border-gray-100"
@@ -429,11 +325,6 @@
               adapt to virtual learning practices, we offer comprehensive
               services so that your school not just survives but thrives.
             </p>
-            <a
-              class="text-xs font-semibold text-primary hover:underline"
-              href="#"
-              >Read more...</a
-            >
           </div>
           <div
             class="text-center flex flex-col items-center p-6 bg-white rounded-xl shadow-xs border border-gray-100"
@@ -454,11 +345,6 @@
               management with an aim to enhance learning outcomes and expedited
               return on investments.
             </p>
-            <a
-              class="text-xs font-semibold text-primary hover:underline"
-              href="#"
-              >Read more...</a
-            >
           </div>
         </div>
         <!-- Secondary / Ecosystem Offerings -->
@@ -480,11 +366,6 @@
               properties, find matching school real estate, and connect with
               each other. It is India's first school real estate platform.
             </p>
-            <a
-              class="text-[11px] font-semibold text-primary hover:underline"
-              href="#"
-              >Read more...</a
-            >
           </div>
           <div
             class="text-center flex flex-col items-center p-5 bg-white rounded-lg border border-gray-100 shadow-xs"
@@ -505,11 +386,6 @@
               Principals, Vice-Principals, Admissions Managers, Operations
               Managers, Curriculum Managers &amp; more.
             </p>
-            <a
-              class="text-[11px] font-semibold text-primary hover:underline"
-              href="#"
-              >Read more...</a
-            >
           </div>
           <div
             class="text-center flex flex-col items-center p-5 bg-white rounded-lg border border-gray-100 shadow-xs"
@@ -528,11 +404,6 @@
               teachers, secondary teachers, administrators, principals, school
               heads, and more roles.
             </p>
-            <a
-              class="text-[11px] font-semibold text-primary hover:underline"
-              href="#"
-              >Read more...</a
-            >
           </div>
           <div
             class="text-center flex flex-col items-center p-5 bg-white rounded-lg border border-gray-100 shadow-xs"
@@ -552,18 +423,13 @@
               websites for schools employing our proprietary, highly secure and
               scalable, Python-based content management framework.
             </p>
-            <a
-              class="text-[11px] font-semibold text-primary hover:underline"
-              href="#"
-              >Read more...</a
-            >
           </div>
         </div>
       </div>
     </section>
     <!-- ================= 6. OUR WORK SECTION ================= -->
     <section class="w-full py-16 bg-white border-b border-gray-200">
-      <div class="max-w-[1240px] mx-auto px-4 sm:px-6">
+      <div class="container mx-auto px-4 sm:px-6">
         <div class="text-center max-w-3xl mx-auto mb-12">
           <h2
             class="font-display text-2xl sm:text-3xl font-bold text-gray-900 mb-3"
@@ -594,7 +460,7 @@
               />
             </div>
             <div class="p-4 text-center bg-gray-900 text-white">
-              <h4 class="font-semibold text-sm">The School of Rajya</h4>
+              <h4 class="font-semibold text-sm text-white">The School of Rajya</h4>
               <p class="text-[11px] text-gray-400 mt-0.5">
                 Hosur Bagalur Road, Bengaluru
               </p>
@@ -612,7 +478,7 @@
               />
             </div>
             <div class="p-4 text-center bg-gray-900 text-white">
-              <h4 class="font-semibold text-sm">Candiiidus School</h4>
+              <h4 class="font-semibold text-sm text-white">Candiiidus School</h4>
               <p class="text-[11px] text-gray-400 mt-0.5">
                 Miyapur, Hyderabad, Telangana
               </p>
@@ -630,7 +496,7 @@
               />
             </div>
             <div class="p-4 text-center bg-gray-900 text-white">
-              <h4 class="font-semibold text-sm">Samyuktha School</h4>
+              <h4 class="font-semibold text-sm text-white">Samyuktha School</h4>
               <p class="text-[11px] text-gray-400 mt-0.5">
                 Sangareddy, Telangana
               </p>
@@ -648,7 +514,7 @@
               />
             </div>
             <div class="p-4 text-center bg-gray-900 text-white">
-              <h4 class="font-semibold text-sm">The Celestiia School</h4>
+              <h4 class="font-semibold text-sm text-white">The Celestiia School</h4>
               <p class="text-[11px] text-gray-400 mt-0.5">
                 Ameenpur, Hyderabad, Telangana
               </p>
@@ -666,7 +532,7 @@
               />
             </div>
             <div class="p-4 text-center bg-gray-900 text-white">
-              <h4 class="font-semibold text-sm">Atlantis The World School</h4>
+              <h4 class="font-semibold text-sm text-white">Atlantis The World School</h4>
               <p class="text-[11px] text-gray-400 mt-0.5">
                 Tirupati, Andhra Pradesh
               </p>
@@ -684,7 +550,7 @@
               />
             </div>
             <div class="p-4 text-center bg-gray-900 text-white">
-              <h4 class="font-semibold text-sm">
+              <h4 class="font-semibold text-sm text-white">
                 Next-Gen International School, Guntur
               </h4>
               <p class="text-[11px] text-gray-400 mt-0.5">
@@ -704,7 +570,7 @@
               />
             </div>
             <div class="p-4 text-center bg-gray-900 text-white">
-              <h4 class="font-semibold text-sm">
+              <h4 class="font-semibold text-sm text-white">
                 Anantha Lakshmi International School
               </h4>
               <p class="text-[11px] text-gray-400 mt-0.5">
@@ -724,7 +590,7 @@
               />
             </div>
             <div class="p-4 text-center bg-gray-900 text-white">
-              <h4 class="font-semibold text-sm">
+              <h4 class="font-semibold text-sm text-white">
                 International (Delhi) Public School Proddatur
               </h4>
               <p class="text-[11px] text-gray-400 mt-0.5">
@@ -744,26 +610,18 @@
               />
             </div>
             <div class="p-4 text-center bg-gray-900 text-white">
-              <h4 class="font-semibold text-sm">NLK Academy</h4>
+              <h4 class="font-semibold text-sm text-white">NLK Academy</h4>
               <p class="text-[11px] text-gray-400 mt-0.5">
                 Kanpur, Uttar Pradesh
               </p>
             </div>
           </div>
         </div>
-        <div class="text-center">
-          <a
-            class="inline-flex items-center gap-2 bg-[#2d3748] hover:bg-[#1a202c] text-white text-xs font-semibold px-6 py-2.5 rounded shadow-sm transition-colors"
-            href="#"
-          >
-            Browse All Projects
-          </a>
-        </div>
       </div>
     </section>
     <!-- ================= 7. SCHOOL BRANDS SECTION ================= -->
     <section class="w-full py-16 bg-[#fafcff] border-b border-gray-200">
-      <div class="max-w-[1240px] mx-auto px-4 sm:px-6">
+      <div class="container mx-auto px-4 sm:px-6">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <!-- Left Column: Copy -->
           <div class="lg:col-span-4 flex flex-col items-start">
@@ -782,12 +640,6 @@
               and deployed several school brand ideas and continue to support
               their growth.
             </p>
-            <a
-              class="inline-flex items-center gap-2 bg-[#2a3a50] hover:bg-primary text-white text-xs font-semibold px-6 py-2.5 rounded transition-colors"
-              href="#"
-            >
-              View All
-            </a>
           </div>
           <!-- Right Column: School Brand Cards -->
           <div class="lg:col-span-8">
@@ -906,7 +758,7 @@
     </section>
     <!-- ================= 8. WHAT OUR CLIENTS SAY ================= -->
     <section class="w-full py-16 bg-white border-b border-gray-200">
-      <div class="max-w-[1240px] mx-auto px-4 sm:px-6">
+      <div class="container mx-auto px-4 sm:px-6">
         <div class="text-center mb-12">
           <h2 class="font-display text-2xl sm:text-3xl font-bold text-gray-900">
             What Our Clients Say ?
@@ -1096,37 +948,11 @@
             </div>
           </div>
         </div>
-        <div class="text-center">
-          <a
-            class="inline-flex items-center gap-2 bg-[#1b3a5b] hover:bg-primary text-white text-xs font-semibold px-6 py-2.5 rounded shadow-sm transition-colors"
-            href="#"
-          >
-            Read More
-          </a>
-        </div>
-      </div>
-    </section>
-    <!-- ================= 9. PROMO BANNER 2 ================= -->
-    <section class="w-full bg-[#1e2f42] text-white py-6">
-      <div
-        class="max-w-[1240px] mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4"
-      >
-        <h3
-          class="font-display text-lg sm:text-xl font-semibold tracking-wide text-center sm:text-left"
-        >
-          Open your own School Anywhere in India
-        </h3>
-        <a
-          class="inline-flex items-center justify-center px-6 py-2 rounded text-xs uppercase tracking-wider font-semibold border border-white hover:bg-white hover:text-[#1e2f42] transition-colors"
-          href="#contact"
-        >
-          Know More
-        </a>
       </div>
     </section>
     <!-- ================= 10. FOUNDER'S BLOG / INSIGHTS ================= -->
     <section class="w-full py-16 bg-[#fbfcfd] border-b border-gray-200">
-      <div class="max-w-[1240px] mx-auto px-4 sm:px-6">
+      <div class="container mx-auto px-4 sm:px-6">
         <div class="text-center mb-12">
           <span class="text-xs uppercase tracking-widest text-primary font-bold"
             >School 360</span
@@ -1320,168 +1146,7 @@
         </div>
       </div>
     </section>
-    <!-- ================= 11. SOCIAL MEDIA & INDUSTRY CHRONICLE ================= -->
-    <section class="w-full py-16 bg-white border-b border-gray-200">
-      <div class="max-w-[1240px] mx-auto px-4 sm:px-6">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
-          <!-- Follow Us / Awareness Banner -->
-          <div class="lg:col-span-6 flex flex-col">
-            <h3
-              class="font-display text-lg font-bold text-gray-900 mb-4 text-center lg:text-left"
-            >
-              Follow Us
-            </h3>
-            <div
-              class="bg-[#eef5fc] border border-gray-200 rounded-xl p-6 flex flex-col items-center justify-center text-center flex-1"
-            >
-              <div class="flex items-center gap-1.5 mb-2">
-                <span
-                  class="w-2.5 h-6 bg-[#e53935] rounded-xs inline-block"
-                ></span>
-                <span
-                  class="w-2.5 h-6 bg-[#fbc02d] rounded-xs inline-block"
-                ></span>
-                <span
-                  class="w-2.5 h-6 bg-[#027ec2] rounded-xs inline-block"
-                ></span>
-                <span class="font-display font-bold text-lg text-gray-900 ml-1"
-                  >SCHOOL <span class="text-primary">SERV</span></span
-                >
-              </div>
-              <p class="text-xs text-gray-500 font-medium mb-4">
-                Awareness Today, Healthier Tomorrow.
-              </p>
-              <div
-                class="w-40 h-40 rounded-full bg-white shadow-md flex items-center justify-center p-3 mb-4 border border-blue-100"
-              >
-                <div class="text-center">
-                  <span
-                    class="material-symbols-outlined text-[48px] text-[#027ec2]"
-                    >public</span
-                  >
-                  <div
-                    class="font-display font-extrabold text-xs text-gray-800 uppercase tracking-wider"
-                  >
-                    WORLD HEALTH DAY
-                  </div>
-                </div>
-              </div>
-              <!-- Ecosystem Portal Links matching original footer banner -->
-              <div
-                class="flex flex-wrap items-center justify-center gap-3 text-[11px] text-gray-600 font-semibold pt-2 border-t border-blue-200/60 w-full"
-              >
-                <span>educatorone.com</span>
-                <span>•</span>
-                <span>SchoolProp.com</span>
-                <span>•</span>
-                <span class="text-red-600">SCHOOL BUY</span>
-                <span>•</span>
-                <span class="text-blue-600">SchoolPortal</span>
-              </div>
-            </div>
-          </div>
-          <!-- Industry Chronicle Feed -->
-          <div class="lg:col-span-6 flex flex-col">
-            <h3
-              class="font-display text-lg font-bold text-gray-900 mb-4 text-center lg:text-left"
-            >
-              Industry Chronicle
-            </h3>
-            <div
-              class="bg-white border border-gray-200 rounded-xl p-4 divide-y divide-gray-100 flex-1 shadow-xs"
-            >
-              <div class="py-3 flex items-start gap-3">
-                <div
-                  class="w-10 h-10 rounded-lg bg-blue-50 text-primary flex items-center justify-center shrink-0"
-                >
-                  <span class="material-symbols-outlined text-[20px]"
-                    >newspaper</span
-                  >
-                </div>
-                <div>
-                  <h4
-                    class="text-xs font-semibold text-gray-800 hover:text-primary cursor-pointer leading-snug"
-                  >
-                    Tripura's New Move on Handing Over Schools to Private Bodies
-                  </h4>
-                  <p class="text-[11px] text-gray-500 mt-1 line-clamp-2">
-                    Manik Saha, Tripura CM, declared that the state government
-                    is uniting some government schools and providing their
-                    governance to organisations like the Ramakrishna Mission to
-                    enhance the education quality...
-                  </p>
-                </div>
-              </div>
-              <div class="py-3 flex items-start gap-3">
-                <div
-                  class="w-10 h-10 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center shrink-0"
-                >
-                  <span class="material-symbols-outlined text-[20px]"
-                    >menu_book</span
-                  >
-                </div>
-                <div>
-                  <h4
-                    class="text-xs font-semibold text-gray-800 hover:text-primary cursor-pointer leading-snug"
-                  >
-                    What is in the Class 6's New Social Science Curriculum?
-                  </h4>
-                  <p class="text-[11px] text-gray-500 mt-1 line-clamp-2">
-                    NCERT is getting ready to reissue its controversial Grade 6
-                    Social Science textbook, 'Exploring Society: India and
-                    Beyond', 4 months after the SC ordered its withdrawal. The
-                    meeting pla...
-                  </p>
-                </div>
-              </div>
-              <div class="py-3 flex items-start gap-3">
-                <div
-                  class="w-10 h-10 rounded-lg bg-green-50 text-green-600 flex items-center justify-center shrink-0"
-                >
-                  <span class="material-symbols-outlined text-[20px]"
-                    >self_improvement</span
-                  >
-                </div>
-                <div>
-                  <h4
-                    class="text-xs font-semibold text-gray-800 hover:text-primary cursor-pointer leading-snug"
-                  >
-                    Haryana's Yoga Initiative: A New Chapter in School Education
-                  </h4>
-                  <p class="text-[11px] text-gray-500 mt-1 line-clamp-2">
-                    The Haryana govt has declared an expansion of the yoga
-                    programme, which will merge it into the Grade 4 curriculum
-                    in schools during 2026-27. Later, the government will extend
-                    the programme to...
-                  </p>
-                </div>
-              </div>
-              <div class="py-3 flex items-start gap-3">
-                <div
-                  class="w-10 h-10 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center shrink-0"
-                >
-                  <span class="material-symbols-outlined text-[20px]"
-                    >gavel</span
-                  >
-                </div>
-                <div>
-                  <h4
-                    class="text-xs font-semibold text-gray-800 hover:text-primary cursor-pointer leading-snug"
-                  >
-                    Can Stricter Fee Regulations Restore Parents' Trust?
-                  </h4>
-                  <p class="text-[11px] text-gray-500 mt-1 line-clamp-2">
-                    As private institutions face increased scrutiny over fee
-                    hikes, states review regulatory mandates to ensure fair cost
-                    standards without hindering institutional development.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    
   </main>
 </template>
 

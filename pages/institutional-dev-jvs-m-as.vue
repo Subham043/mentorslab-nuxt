@@ -96,9 +96,9 @@
             <div
               class="w-12 h-12 rounded-full bg-white shadow-xs border border-gray-100 flex items-center justify-center text-primary shrink-0"
             >
-              <span class="material-symbols-outlined text-[24px]"
-                >workspace_premium</span
-              >
+              <i class="el-icon-star-on text-[24px]">
+                      <span class="apps-craft-dash-border"></span>
+                    </i>
             </div>
             <div>
               <div class="font-display text-2xl font-bold text-gray-900">
@@ -116,7 +116,9 @@
             <div
               class="w-12 h-12 rounded-full bg-white shadow-xs border border-gray-100 flex items-center justify-center text-primary shrink-0"
             >
-              <span class="material-symbols-outlined text-[24px]">school</span>
+             <i class="el-icon-star-on text-[24px]">
+                      <span class="apps-craft-dash-border"></span>
+                    </i>
             </div>
             <div>
               <div class="font-display text-2xl font-bold text-gray-900">
@@ -134,9 +136,9 @@
             <div
               class="w-12 h-12 rounded-full bg-white shadow-xs border border-gray-100 flex items-center justify-center text-primary shrink-0"
             >
-              <span class="material-symbols-outlined text-[24px]"
-                >assignment_turned_in</span
-              >
+              <i class="el-icon-star-on text-[24px]">
+                      <span class="apps-craft-dash-border"></span>
+                    </i>
             </div>
             <div>
               <div class="font-display text-2xl font-bold text-gray-900">
@@ -154,9 +156,9 @@
             <div
               class="w-12 h-12 rounded-full bg-white shadow-xs border border-gray-100 flex items-center justify-center text-primary shrink-0"
             >
-              <span class="material-symbols-outlined text-[24px]"
-                >auto_stories</span
-              >
+              <i class="el-icon-star-on text-[24px]">
+                      <span class="apps-craft-dash-border"></span>
+                    </i>
             </div>
             <div>
               <div class="font-display text-2xl font-bold text-gray-900">
@@ -174,9 +176,9 @@
             <div
               class="w-12 h-12 rounded-full bg-white shadow-xs border border-gray-100 flex items-center justify-center text-primary shrink-0"
             >
-              <span class="material-symbols-outlined text-[24px]"
-                >currency_rupee</span
-              >
+              <i class="el-icon-star-on text-[24px]">
+                      <span class="apps-craft-dash-border"></span>
+                    </i>
             </div>
             <div>
               <div class="font-display text-2xl font-bold text-gray-900">
@@ -194,9 +196,9 @@
             <div
               class="w-12 h-12 rounded-full bg-white shadow-xs border border-gray-100 flex items-center justify-center text-primary shrink-0"
             >
-              <span class="material-symbols-outlined text-[24px]"
-                >sentiment_very_satisfied</span
-              >
+              <i class="el-icon-star-on text-[24px]">
+                      <span class="apps-craft-dash-border"></span>
+                    </i>
             </div>
             <div>
               <div class="font-display text-2xl font-bold text-gray-900">
@@ -214,7 +216,9 @@
             <div
               class="w-12 h-12 rounded-full bg-white shadow-xs border border-gray-100 flex items-center justify-center text-primary shrink-0"
             >
-              <span class="material-symbols-outlined text-[24px]">badge</span>
+              <i class="el-icon-star-on text-[24px]">
+                      <span class="apps-craft-dash-border"></span>
+                    </i>
             </div>
             <div>
               <div class="font-display text-2xl font-bold text-gray-900">
@@ -232,9 +236,9 @@
             <div
               class="w-12 h-12 rounded-full bg-white shadow-xs border border-gray-100 flex items-center justify-center text-primary shrink-0"
             >
-              <span class="material-symbols-outlined text-[24px]"
-                >real_estate_agent</span
-              >
+              <i class="el-icon-star-on text-[24px]">
+                      <span class="apps-craft-dash-border"></span>
+                    </i>
             </div>
             <div>
               <div class="font-display text-2xl font-bold text-gray-900">
@@ -252,9 +256,9 @@
             <div
               class="w-12 h-12 rounded-full bg-white shadow-xs border border-gray-100 flex items-center justify-center text-primary shrink-0"
             >
-              <span class="material-symbols-outlined text-[24px]"
-                >shopping_cart</span
-              >
+             <i class="el-icon-star-on text-[24px]">
+                      <span class="apps-craft-dash-border"></span>
+                    </i>
             </div>
             <div>
               <div class="font-display text-2xl font-bold text-gray-900">
@@ -288,9 +292,9 @@
             <div
               class="w-14 h-14 rounded-full bg-primary-light flex items-center justify-center text-primary mb-4"
             >
-              <span class="material-symbols-outlined text-[28px]"
-                >settings</span
-              >
+              <i class="el-icon-star-on text-[24px]">
+                      <span class="apps-craft-dash-border"></span>
+                    </i>
             </div>
             <h3 class="font-display font-bold text-base text-gray-900 mb-2">
               School Setup
@@ -310,9 +314,9 @@
             <div
               class="w-14 h-14 rounded-full bg-primary-light flex items-center justify-center text-primary mb-4"
             >
-              <span class="material-symbols-outlined text-[28px]"
-                >monitoring</span
-              >
+              <i class="el-icon-star-on text-[24px]">
+                      <span class="apps-craft-dash-border"></span>
+                    </i>
             </div>
             <h3 class="font-display font-bold text-base text-gray-900 mb-2">
               School Improvement
@@ -332,7 +336,9 @@
             <div
               class="w-14 h-14 rounded-full bg-primary-light flex items-center justify-center text-primary mb-4"
             >
-              <span class="material-symbols-outlined text-[28px]">people</span>
+             <i class="el-icon-star-on text-[24px]">
+                      <span class="apps-craft-dash-border"></span>
+                    </i>
             </div>
             <h3 class="font-display font-bold text-base text-gray-900 mb-2">
               School Management
@@ -355,7 +361,9 @@
             <div
               class="w-12 h-12 rounded-full bg-[#eef4ff] text-primary flex items-center justify-center mb-3"
             >
-              <span class="material-symbols-outlined text-[24px]">domain</span>
+              <i class="el-icon-star-on text-[24px]">
+                      <span class="apps-craft-dash-border"></span>
+                    </i>
             </div>
             <h4 class="font-display font-bold text-sm text-gray-900 mb-2">
               School Property
@@ -373,9 +381,9 @@
             <div
               class="w-12 h-12 rounded-full bg-[#eef4ff] text-primary flex items-center justify-center mb-3"
             >
-              <span class="material-symbols-outlined text-[24px]"
-                >support_agent</span
-              >
+              <i class="el-icon-star-on text-[24px]">
+                      <span class="apps-craft-dash-border"></span>
+                    </i>
             </div>
             <h4 class="font-display font-bold text-sm text-gray-900 mb-2">
               Recruit School Leaders
@@ -393,7 +401,9 @@
             <div
               class="w-12 h-12 rounded-full bg-[#eef4ff] text-primary flex items-center justify-center mb-3"
             >
-              <span class="material-symbols-outlined text-[24px]">school</span>
+              <i class="el-icon-star-on text-[24px]">
+                      <span class="apps-craft-dash-border"></span>
+                    </i>
             </div>
             <h4 class="font-display font-bold text-sm text-gray-900 mb-2">
               Hire Teachers
@@ -411,9 +421,9 @@
             <div
               class="w-12 h-12 rounded-full bg-[#eef4ff] text-primary flex items-center justify-center mb-3"
             >
-              <span class="material-symbols-outlined text-[24px]"
-                >laptop_mac</span
-              >
+              <i class="el-icon-star-on text-[24px]">
+                      <span class="apps-craft-dash-border"></span>
+                    </i>
             </div>
             <h4 class="font-display font-bold text-sm text-gray-900 mb-2">
               Build School Website

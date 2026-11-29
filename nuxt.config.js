@@ -50,11 +50,59 @@ export default {
         href: '/apple-touch-icon.png',
       },
       { rel: 'icon', type: 'image/png', href: '/icon.png' },
+      { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
+      { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: 'anonymous' }
     ],
+    script: [
+      {
+        hid: 'tailwind-config',
+        innerHTML: `
+          tailwind.config = {
+            darkMode: "class",
+            theme: {
+              extend: {
+                colors: {
+                  "primary": "#027ec2",
+                  "primary-dark": "#015c8f",
+                  "primary-light": "#dde8fa",
+                  "primary-container": "#007abc",
+                  "secondary-container": "#ffe85d",
+                  "secondary": "#6b5f00",
+                  "surface": "#ffffff",
+                  "surface-dim": "#f4f6fa",
+                  "surface-container-low": "#f8faff",
+                  "surface-container": "#edf2f9",
+                  "surface-container-high": "#e2e9f3",
+                  "on-surface": "#1e293b",
+                  "on-surface-variant": "#4b5563",
+                  "outline": "#cbd5e1",
+                  "outline-variant": "#e2e8f0",
+                  "quote-gold": "#c89d5d",
+                  "quote-gold-light": "#fdf7ed",
+                  "quote-gold-border": "#f1dfc5"
+                },
+                fontFamily: {
+                  sans: ["Inter", "sans-serif"],
+                  display: ["Plus Jakarta Sans", "Inter", "sans-serif"]
+                }
+              }
+            }
+          };
+        `
+      },
+      {
+        hid: 'tailwind-cdn',
+        src: 'https://cdn.tailwindcss.com?plugins=forms,container-queries',
+        defer: true
+      }
+    ],
+    __dangerouslyDisableSanitizersByTagID: {
+      'tailwind-config': ['innerHTML']
+    }
   },
 
   // Global CSS: https://go.nuxtjs.dev/config-css
-  css: ['element-ui/lib/theme-chalk/index.css'],
+  css: ['element-ui/lib/theme-chalk/index.css', '~/static/css/main.css'],
 
   // Plugins to run before rendering page: https://go.nuxtjs.dev/config-plugins
   plugins: [

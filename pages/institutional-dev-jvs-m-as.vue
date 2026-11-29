@@ -20,16 +20,6 @@
                 ></span>
               </span>
             </h1>
-            <!-- Verbatim Paragraph / Black Accent Container -->
-            <div
-              class="bg-[#111827] text-white p-4 sm:p-5 rounded-md text-sm sm:text-base leading-relaxed mb-6 shadow-sm"
-            >
-              <p class="font-medium text-gray-100">
-                The resolution to create schools capable of imbuing students
-                with the spirit to lead and excel in the 21st century drove us
-                and makes us the leading school consultants in India.
-              </p>
-            </div>
             <!-- Verbatim Supporting Text -->
             <p
               class="text-sm sm:text-[15px] text-gray-600 leading-relaxed mb-8"
@@ -42,11 +32,21 @@
               unparalleled education to the target community and are adept at
               launching independent school brands.
             </p>
+            <!-- Verbatim Paragraph / Black Accent Container -->
+            <div
+              class="bg-[#111827] text-white p-4 sm:p-5 rounded-md text-sm sm:text-base leading-relaxed mb-6 shadow-sm"
+            >
+              <p class="font-medium text-gray-100">
+                The resolution to create schools capable of imbuing students
+                with the spirit to lead and excel in the 21st century drove us
+                and makes us the leading school consultants in India.
+              </p>
+            </div>
           </div>
           <!-- Right Column: Creative Child Learning Scene -->
           <div class="lg:col-span-5 relative flex justify-center">
             <div
-              class="relative w-full max-w-[460px] rounded-2xl overflow-hidden shadow-lg border border-gray-100 bg-[#f9fafb]"
+              class="relative w-full max-w-full rounded-2xl overflow-hidden shadow-lg border border-gray-100 bg-[#f9fafb]"
             >
               <img
                 alt="Creative school children exploring imaginative learning and aspiring to lead"
@@ -290,7 +290,7 @@
             class="text-center flex flex-col items-center p-6 bg-white rounded-xl shadow-xs border border-gray-100"
           >
             <div
-              class="w-14 h-14 rounded-full bg-primary-light flex items-center justify-center text-primary mb-4"
+              class="w-12 h-12 rounded-full bg-[#eef4ff] text-primary flex items-center justify-center mb-3"
             >
               <i class="el-icon-star-on text-[24px]">
                       <span class="apps-craft-dash-border"></span>
@@ -312,7 +312,7 @@
             class="text-center flex flex-col items-center p-6 bg-white rounded-xl shadow-xs border border-gray-100"
           >
             <div
-              class="w-14 h-14 rounded-full bg-primary-light flex items-center justify-center text-primary mb-4"
+              class="w-12 h-12 rounded-full bg-[#eef4ff] text-primary flex items-center justify-center mb-3"
             >
               <i class="el-icon-star-on text-[24px]">
                       <span class="apps-craft-dash-border"></span>
@@ -334,9 +334,9 @@
             class="text-center flex flex-col items-center p-6 bg-white rounded-xl shadow-xs border border-gray-100"
           >
             <div
-              class="w-14 h-14 rounded-full bg-primary-light flex items-center justify-center text-primary mb-4"
+              class="w-12 h-12 rounded-full bg-[#eef4ff] text-primary flex items-center justify-center mb-3"
             >
-             <i class="el-icon-star-on text-[24px]">
+              <i class="el-icon-star-on text-[24px]">
                       <span class="apps-craft-dash-border"></span>
                     </i>
             </div>

@@ -47,7 +47,7 @@
                   <NuxtLink to="/about-us">About</NuxtLink>
                 </li> -->
                 <li class="">
-                  <NuxtLink to="/grooming-principal-aspirants">Grooming Principal Aspirants</NuxtLink>
+                  <NuxtLink to="/institutional-dev-jvs-m-as">Institutional Dev - JVs / M&As</NuxtLink>
                 </li>
                 <li>
                   <el-dropdown>
